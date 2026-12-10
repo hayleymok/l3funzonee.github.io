@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L3 FUN ZONE｜学生专属线上游乐场</title>
+<style>
+:root{--navy:#202b45;--ink:#263149;--muted:#788197;--paper:#f7f7fb;--white:#fff;--coral:#ff806e;--yellow:#ffd36e;--mint:#bcebd9;--lav:#d9cafa;--pink:#ffd2df;--line:#e9eaf1;--shadow:0 12px 34px #26314912}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Noto Sans SC","Microsoft YaHei",sans-serif}button,input{font:inherit}button{cursor:pointer;border:0}.app{max-width:1240px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:var(--navy);color:white;display:grid;place-items:center;font-size:24px;font-weight:900}.brand h1{font-size:19px;margin:0;letter-spacing:.5px}.brand small{color:var(--muted)}.top-actions{display:flex;gap:9px;align-items:center}.pill{padding:10px 15px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:700}.pill.primary,.btn.primary{background:var(--navy);color:white;border-color:var(--navy)}.hero{background:var(--navy);color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1.25fr .75fr;gap:20px;overflow:hidden;position:relative;box-shadow:var(--shadow)}.eyebrow{font-size:12px;letter-spacing:2px;color:#bfc9e0;font-weight:800}.hero h2{font-size:clamp(32px,5vw,54px);line-height:1.08;margin:12px 0}.hero p{color:#d4d9e6;max-width:530px;line-height:1.7}.hero-art{display:flex;align-items:center;justify-content:center;position:relative;min-height:200px}.orb{width:190px;height:190px;border-radius:50%;background:linear-gradient(140deg,var(--yellow),var(--coral));display:grid;place-items:center;font-size:92px;box-shadow:0 18px 55px #0003;transform:rotate(-8deg)}.float{position:absolute;background:#fff;color:var(--ink);padding:12px 16px;border-radius:15px;font-weight:800;box-shadow:var(--shadow)}.f1{top:12px;left:2%}.f2{bottom:12px;right:0}.section-head{display:flex;align-items:end;justify-content:space-between;margin:30px 0 14px;gap:12px}.section-head h3{margin:0;font-size:21px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile,.panel,.game,.event,.reward{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 5px 18px #26314908}.tile{min-height:145px;transition:.2s}.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.tile .emoji{font-size:31px}.tile h4{margin:13px 0 5px;font-size:16px}.tile p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}.tile button{margin-top:12px;background:#f1f2f7;padding:8px 12px;border-radius:999px;font-weight:700;color:var(--ink);font-size:12px}.wide-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:14px}.panel h3{margin:0 0 14px}.balance{display:flex;justify-content:space-between;align-items:center;background:#fff7e6;border-radius:16px;padding:16px}.balance strong{font-size:28px}.mini{font-size:12px;color:var(--muted)}.progress{height:9px;border-radius:99px;background:#eceef4;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;background:var(--coral);width:30%}.btn{padding:11px 16px;border-radius:12px;background:#f0f1f6;color:var(--ink);font-weight:800}.btn.small{padding:8px 12px;font-size:12px}.btn:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.list{display:grid;gap:10px}.event,.reward,.game{display:flex;align-items:center;gap:13px}.event-icon,.reward-icon,.game-icon{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:25px;flex-shrink:0}.event-icon{background:#ffe3dc}.reward-icon{background:#e3f5ec}.game-icon{background:#eee8ff}.event h4,.reward h4,.game h4{margin:0 0 4px}.event p,.reward p,.game p{margin:0;color:var(--muted);font-size:12px}.event .btn,.reward .btn,.game .btn{margin-left:auto;white-space:nowrap}.nav{position:sticky;bottom:12px;margin:24px auto 0;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 35px #1d294322;padding:9px;display:flex;justify-content:space-around;z-index:5}.nav button{background:transparent;color:var(--muted);font-size:12px;font-weight:800;padding:9px 13px;border-radius:12px}.nav button.active{background:var(--navy);color:#fff}.page{display:none}.page.active{display:block}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.lucky{border-radius:19px;padding:17px;min-height:180px;color:#473b32;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}.lucky:nth-child(4n+1){background:linear-gradient(145deg,#ffe2a5,#ffb98e)}.lucky:nth-child(4n+2){background:linear-gradient(145deg,#d9f5e7,#a6dfcb)}.lucky:nth-child(4n+3){background:linear-gradient(145deg,#e8ddff,#c6b5f5)}.lucky:nth-child(4n){background:linear-gradient(145deg,#ffdce6,#ffb7cb)}.lucky .big{font-size:43px}.lucky small{font-weight:800;opacity:.65}.lucky h4{font-size:17px;margin:8px 0}.tag{font-size:10px;background:#ffffff99;padding:5px 8px;border-radius:99px;width:max-content;font-weight:900}.game-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.game{padding:14px}.game h4{font-size:15px}.modal-back{position:fixed;inset:0;background:#10182bb3;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal-back.show{display:flex}.modal{background:#fff;border-radius:24px;padding:24px;max-width:470px;width:100%;box-shadow:0 25px 80px #0004;max-height:90vh;overflow:auto}.modal h3{margin:0 0 8px}.modal p{color:var(--muted);line-height:1.6}.modal input{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;margin:7px 0 12px}.modal-actions{display:flex;gap:9px;justify-content:flex-end;margin-top:15px}.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:999px;z-index:40;display:none;box-shadow:var(--shadow);font-size:13px}.toast.show{display:block}.muted{color:var(--muted)}.profile-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#f6f7fb;border-radius:15px;padding:14px}.stat strong{display:block;font-size:22px}.stat span{font-size:11px;color:var(--muted)}.admin-note{background:#fff7e6;padding:13px;border-radius:14px;font-size:12px;color:#755b2c;line-height:1.6}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.hero-art{min-height:160px}.wide-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.app{padding:14px}.top{align-items:flex-start}.top-actions{flex-direction:column;align-items:flex-end}.hero{padding:24px}.hero-art{min-height:135px}.orb{width:135px;height:135px;font-size:65px}.grid{gap:9px}.tile{padding:14px;min-height:135px}.cards{gap:9px}.lucky{min-height:155px;padding:13px}.game-grid{grid-template-columns:1fr}.nav{overflow:auto;justify-content:flex-start}.nav button{min-width:65px}.profile-stats{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">L3</div><div><h1>L3 FUN ZONE</h1><small>PLAY MORE. WIN MORE. HAVE FUN.</small></div></div>
+ <div class="top-actions"><button class="pill" id="pointsTop">✨ 0 POINTS</button><button class="pill primary" id="authBtn">登录 / 注册</button></div>
+</header>
+
+<main>
+<section id="home" class="page active">
+ <div class="hero">
+  <div><div class="eyebrow">YOUR STUDY BREAK STARTS HERE</div><h2>今天想玩点<br>什么？</h2><p>欢迎来到 L3 学生专属线上游乐场！玩小游戏、抽好运卡、参加活动，还能收集 FUN POINTS，兑换专属奖励。</p><button class="btn" style="background:var(--yellow);color:#352e29" onclick="go('games')">开始探索　→</button></div>
+  <div class="hero-art"><div class="float f1">🎴 今日好运已上线</div><div class="orb">🎮</div><div class="float f2">✨ Let's have fun!</div></div>
+ </div>
+ <div class="section-head"><div><h3>探索 FUN ZONE</h3><p>选择你今天想玩的专区</p></div></div>
+ <div class="grid">
+  <div class="tile"><div class="emoji">🎮</div><h4>FUN GAMES</h4><p>小游戏、脑力挑战、反应测试</p><button onclick="go('games')">去玩游戏 →</button></div>
+  <div class="tile"><div class="emoji">🍀</div><h4>LUCKY ZONE</h4><p>每日好运卡、刮刮卡、幸运转盘</p><button onclick="go('lucky')">抽取好运 →</button></div>
+  <div class="tile"><div class="emoji">🫶</div><h4>SOCIAL ZONE</h4><p>好友邀请、组队任务、课程助力</p><button onclick="go('social')">找朋友玩 →</button></div>
+  <div class="tile"><div class="emoji">🎁</div><h4>FUN SHOP</h4><p>用积分兑换 L3 专属福利</p><button onclick="go('shop')">逛逛商城 →</button></div>
+ </div>
+ <div class="section-head"><div><h3>正在发生的事</h3><p>别错过 L3 最新活动</p></div><button class="btn small" onclick="go('events')">全部活动</button></div>
+ <div class="wide-grid">
+  <div class="list">
+   <div class="event"><div class="event-icon">🔮</div><div><h4>UEC 成绩放榜预测</h4><p>预测挑战 · 免费参与 · 留下你的祝福</p></div><button class="btn small" onclick="openPrediction()">参加</button></div>
+   <div class="event"><div class="event-icon">🎊</div><div><h4>本月好运任务</h4><p>完成小任务，收集限定纪念卡</p></div><button class="btn small" onclick="go('events')">查看</button></div>
+  </div>
+  <div class="panel"><h3>我的 FUN POINTS</h3><div class="balance"><div><div class="mini">当前积分</div><strong id="homePoints">0</strong></div><div style="font-size:34px">🪙</div></div><div class="progress"><span id="levelProgress"></span></div><div class="row"><span class="mini" id="levelText">注册成为会员，开始收集积分</span><button class="btn small" onclick="go('profile')">我的账户</button></div></div>
+ </div>
+</section>
+
+<section id="games" class="page">
+ <div class="section-head"><div><h3>🎮 FUN GAMES</h3><p>休息一下，来挑战你的反应和脑力！</p></div></div>
+ <div class="game-grid">
+  <div class="game"><div class="game-icon">🧠</div><div><h4>脑筋急转弯</h4><p>答对问题，挑战你的脑洞</p></div><button class="btn small" onclick="playQuiz()">开始</button></div>
+  <div class="game"><div class="game-icon">✊</div><div><h4>幸运猜拳</h4><p>和 L3 小伙伴来一局</p></div><button class="btn small" onclick="playRPS()">开始</button></div>
+  <div class="game"><div class="game-icon">🔢</div><div><h4>幸运数字</h4><p>猜猜今天的幸运数字</p></div><button class="btn small" onclick="playNumber()">开始</button></div>
+  <div class="game"><div class="game-icon">⚡</div><div><h4>反应力挑战</h4><p>测试你的点击反应</p></div><button class="btn small" onclick="startReaction()">开始</button></div>
+  <div class="game"><div class="game-icon">😀</div><div><h4>Emoji 猜猜看</h4><p>看表情猜词语或电影</p></div><button class="btn small" onclick="playEmoji()">开始</button></div>
+  <div class="game"><div class="game-icon">📝</div><div><h4>独中生人格测试</h4><p>看看你是哪一种统考生</p></div><button class="btn small" onclick="personality()">开始</button></div>
+ </div>
+ <div class="admin-note" style="margin-top:16px">小游戏为体验版。游客可以直接玩；登录会员后，符合条件的游戏任务才会记录积分。为避免刷分，同一游戏的积分奖励设有每日次数限制。</div>
+</section>
+
+<section id="lucky" class="page">
+ <div class="section-head"><div><h3>🍀 LUCKY ZONE</h3><p>好运每天都有，记得回来看看！</p></div></div>
+ <div class="panel" style="margin-bottom:15px"><div class="row"><div><h3 style="margin-bottom:5px">今日免费好运卡</h3><p class="mini">每天可领取一次。会员可收藏卡片到个人图鉴。</p></div><button class="btn primary" onclick="drawCard()">抽一张好运卡</button></div></div>
+ <div class="cards" id="cardGrid"></div>
+ <div class="section-head"><div><h3>幸运转盘</h3><p>转动一下，看看今天的运气如何</p></div></div>
+ <div class="panel row"><div><div style="font-size:44px">🎡</div><h3 style="margin:4px 0">每日幸运转盘</h3><p class="mini">体验版转盘，奖励为随机 FUN POINTS 或趣味称号。</p></div><button class="btn primary" onclick="spinWheel()">转起来！</button></div>
+</section>
+
+<section id="social" class="page">
+ <div class="section-head"><div><h3>🫶 SOCIAL ZONE</h3><p>好玩的事，当然要和朋友一起！</p></div></div>
+ <div class="wide-grid">
+  <div class="panel"><h3>邀请好友加入 FUN ZONE</h3><p class="muted">分享 L3 FUN ZONE 给朋友。好友注册并完成首次有效任务后，会员可获得邀请积分。</p><div class="balance"><div><div class="mini">我的邀请奖励</div><strong id="inviteCount">0 位好友</strong></div><div style="font-size:32px">🤝</div></div><button class="btn primary" style="margin-top:14px" onclick="inviteFriend()">复制邀请链接</button></div>
+  <div class="panel"><h3>课程好友助力</h3><p class="muted">和同学一起参与 L3 课程活动，符合条件的有效新生助力可解锁课程优惠。</p><div style="font-size:44px">🪓</div><div class="mini">演示进度：RM 8 / RM 50</div><div class="progress"><span style="width:16%"></span></div><button class="btn" onclick="toast('助力活动需由 L3 后台发布真实课程、优惠规则及有效期限。')">查看助力规则</button></div>
+ </div>
+ <div class="section-head"><div><h3>本周 FUN STAR</h3><p>排行榜示例，正式版将显示会员昵称与积分</p></div></div>
+ <div class="panel list"><div class="row"><strong>🥇 1　Sunny</strong><span class="muted">320 pts</span></div><div class="row"><strong>🥈 2　Mochi</strong><span class="muted">280 pts</span></div><div class="row"><strong>🥉 3　小星星</strong><span class="muted">245 pts</span></div><div class="mini">演示排行榜，不代表真实学生数据。</div></div>
+</section>
+
+<section id="events" class="page">
+ <div class="section-head"><div><h3>📅 EVENT ZONE</h3><p>每一次活动，都有机会解锁新惊喜。</p></div></div>
+ <div class="list">
+  <div class="event"><div class="event-icon">🔮</div><div><h4>UEC 成绩放榜预测挑战</h4><p>免费参与 · 预测成绩 · 领取纪念好运卡</p></div><button class="btn small" onclick="openPrediction()">参加活动</button></div>
+  <div class="event"><div class="event-icon">🎄</div><div><h4>节日限定好运卡</h4><p>活动期间领取限定卡片，会员可保存收藏</p></div><button class="btn small" onclick="drawCard()">领取卡片</button></div>
+  <div class="event"><div class="event-icon">📚</div><div><h4>L3 免费公开课</h4><p>报名参加线上公开课，完成活动任务领取积分</p></div><button class="btn small" onclick="toast('公开课报名链接可由 L3 管理员在正式版后台设置。')">了解详情</button></div>
+ </div>
+</section>
+
+<section id="shop" class="page">
+ <div class="section-head"><div><h3>🎁 FUN SHOP</h3><p>用 FUN POINTS 兑换你的专属奖励。</p></div><span class="pill" id="shopPoints">0 POINTS</span></div>
+ <div class="grid" id="rewardGrid"></div>
+ <p class="mini" style="margin-top:12px">商品、库存及兑换条件以 L3 正式公布为准。此原型仅展示兑换流程。</p>
+</section>
+
+<section id="profile" class="page">
+ <div class="section-head"><div><h3>👤 MY FUN</h3><p>你的 FUN ZONE 个人空间</p></div></div>
+ <div class="panel" id="profilePanel"></div>
+ <div class="section-head"><div><h3>我的收藏好运卡</h3><p>注册登录后，卡片将保存在此处</p></div></div>
+ <div class="cards" id="collectionGrid"></div>
+ <div class="section-head"><div><h3>积分记录</h3></div></div>
+ <div class="panel list" id="history"></div>
+</section>
+</main>
+
+<nav class="nav">
+ <button class="active" data-page="home" onclick="go('home')">🏠 首页</button>
+ <button data-page="games" onclick="go('games')">🎮 游戏</button>
+ <button data-page="lucky" onclick="go('lucky')">🍀 好运</button>
+ <button data-page="events" onclick="go('events')">📅 活动</button>
+ <button data-page="shop" onclick="go('shop')">🎁 商城</button>
+ <button data-page="profile" onclick="go('profile')">👤 我的</button>
+</nav>
+</div>
+
+<div class="modal-back" id="modalBack"><div class="modal" id="modal"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='l3_fun_zone_demo_v1';
+const initial={user:null,points:0,cards:[],history:[],lastDaily:null,lastWheel:null,lastCard:null,invites:0,played:{}};
+let state=load();
+function load(){try{return {...initial,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){return {...initial}}}
+function save(){localStorage.setItem(KEY,JSON.stringify(state));render()}
+function isMember(){return !!state.user}
+function today(){return new Date().toLocaleDateString('en-CA')}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2400)}
+function modal(title,body,actions=''){document.getElementById('modal').innerHTML=`<h3>${title}</h3>${body}<div class="modal-actions">${actions||'<button class="btn primary" onclick="closeModal()">知道了</button>'}</div>`;document.getElementById('modalBack').classList.add('show')}
+function closeModal(){document.getElementById('modalBack').classList.remove('show')}
+document.getElementById('modalBack').addEventListener('click',e=>{if(e.target.id==='modalBack')closeModal()});
+function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(page).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));window.scrollTo({top:0,behavior:'smooth'});render()}
+function earn(amount,reason,limitKey){if(!isMember()){modal('加入 L3 FUN ZONE 会员',`<p>注册后即可保存积分、收藏好运卡及兑换专属福利。</p>` ,'<button class="btn" onclick="closeModal()">稍后</button><button class="btn primary" onclick="closeModal();auth()">注册 / 登录</button>');return false}
+ if(limitKey&&state.played[limitKey]===today()){toast('今天已经领取过这项积分奖励啦，明天再来！');return false}
+ state.points+=amount;state.history.unshift({date:today(),reason,amount});if(limitKey)state.played[limitKey]=today();save();toast(`获得 ${amount} FUN POINTS！`);return true}
+function auth(){modal('注册 / 登录',`<p>创建你的会员账号，保存积分和好运卡。此原型使用本机演示资料；正式上线需连接安全的会员系统。</p><label class="mini">你的昵称</label><input id="nick" placeholder="例如：Mochi"><label class="mini">Email（演示用）</label><input id="email" type="email" placeholder="name@example.com">`,'<button class="btn" onclick="closeModal()">取消</button><button class="btn primary" onclick="register()">进入 FUN ZONE</button>')}
+function register(){let n=document.getElementById('nick').value.trim(),e=document.getElementById('email').value.trim();if(!n||!e||!e.includes('@')){toast('请填写昵称和有效 Email');return}state.user={name:n,email:e};save();closeModal();toast(`欢迎加入，${n}！`)}
+function logout(){state.user=null;save();toast('已退出演示账号')}
+function drawCard(){const cards=[['🌈','彩虹好运卡','愿今天的努力都有回响。'],['🍀','幸运四叶草','好事正在悄悄靠近你。'],['⭐','闪耀之星','今天也要相信自己的光。'],['🧋','奶茶快乐卡','先补充快乐，再继续出发。'],['🚀','逆袭启动卡','慢慢来，也能走很远。'],['🌻','向阳而生卡','保持热爱，继续发光。']];let c=cards[Math.floor(Math.random()*cards.length)];modal('你抽到了！',`<div style="background:linear-gradient(135deg,#ffe2a5,#ffd0dc);padding:25px;border-radius:18px;text-align:center"><div style="font-size:64px">${c[0]}</div><h2>${c[1]}</h2><p style="color:#5c4b48">${c[2]}</p></div><p>${isMember()?'这张卡可以收藏到你的个人图鉴。':'注册会员即可收藏好运卡。'}</p>`,'<button class="btn" onclick="closeModal()">收下好运</button><button class="btn primary" onclick="collectCard('+JSON.stringify(c).replace(/"/g,'&quot;')+')">收藏卡片</button>')}
+function collectCard(c){if(!isMember()){closeModal();auth();return}if(state.cards.some(x=>x[1]===c[1])){toast('这张卡已经在你的收藏里啦！');closeModal();return}state.cards.unshift(c);save();closeModal();toast('好运卡已加入收藏！')}
+function spinWheel(){if(!isMember()){auth();return}if(state.lastWheel===today()){toast('今天已经转过幸运转盘啦！');return}let prizes=[5,10,15,20,30,50],p=prizes[Math.floor(Math.random()*prizes.length)];state.lastWheel=today();state.points+=p;state.history.unshift({date:today(),reason:'幸运转盘',amount:p});save();modal('🎡 转盘结果',`<div style="text-align:center;padding:15px"><div style="font-size:60px">🎉</div><h2>恭喜获得 ${p} FUN POINTS！</h2><p>明天再来试试手气。</p></div>`)}
+function playQuiz(){let qs=[['什么东西越洗越脏？','水'],['什么门永远关不上？','球门'],['什么东西有头有尾，却没有身体？','硬币']];let q=qs[Math.floor(Math.random()*qs.length)];modal('🧠 脑筋急转弯',`<p style="font-size:18px;color:var(--ink)">${q[0]}</p><input id="answer" placeholder="输入你的答案">`,'<button class="btn" onclick="closeModal()">退出</button><button class="btn primary" onclick="checkAnswer('+JSON.stringify(q[1])+')">提交答案</button>')}
+function checkAnswer(a){let v=document.getElementById('answer').value.trim();if(v===a){closeModal();earn(5,'脑筋急转弯答对','quiz');toast('答对啦！')}else toast('再想一想，答案不太对哦！')}
+function playRPS(){let opts=['石头','剪刀','布'];let cpu=opts[Math.floor(Math.random()*3)];modal('✊ 幸运猜拳',`<p>选一个和 L3 对战！</p><div class="row">${opts.map(x=>`<button class="btn" onclick="rps('${x}','${cpu}')">${x}</button>`).join('')}</div>`,'<button class="btn" onclick="closeModal()">取消</button>')}
+function rps(a,b){let win=(a==='石头'&&b==='剪刀')||(a==='剪刀'&&b==='布')||(a==='布'&&b==='石头');let draw=a===b;closeModal();modal('对战结果',`<p style="font-size:19px;text-align:center">${a}　VS　${b}</p><h2 style="text-align:center">${draw?'平手！':win?'你赢了！🎉':'这局 L3 获胜！'}</h2>`);if(win)earn(3,'幸运猜拳获胜','rps')}
+function playNumber(){let n=Math.floor(Math.random()*5)+1;modal('🔢 幸运数字',`<p>猜猜 1 到 5，今天的幸运数字是什么？</p><div class="row">${[1,2,3,4,5].map(x=>`<button class="btn" onclick="guessNumber(${x},${n})">${x}</button>`).join('')}</div>`,'<button class="btn" onclick="closeModal()">取消</button>')}
+function guessNumber(x,n){closeModal();modal('猜数字结果',`<h2 style="text-align:center">${x===n?'🎉 猜中了！':'再接再厉！'}</h2><p style="text-align:center">今天的幸运数字是 ${n}。</p>`);if(x===n)earn(5,'猜中幸运数字','number')}
+let reactionTimer=null,reactionStart=0;
+function startReaction(){modal('⚡ 反应力挑战',`<p>点击开始后，等画面变成绿色再快速点击。不要太早哦！</p><button class="btn primary" onclick="reactionReady()" id="reactionStart">准备好了</button><div id="reactionArea" style="height:100px;border-radius:15px;background:#eeeef4;margin-top:12px;display:grid;place-items:center;font-weight:800">等待开始</div>`)}
+function reactionReady(){let area=document.getElementById('reactionArea');area.textContent='等待绿色…';area.style.background='#ffd36e';document.getElementById('reactionStart').disabled=true;let delay=1500+Math.random()*3000;reactionTimer=setTimeout(()=>{area.style.background='#70d7a8';area.textContent='现在点击！';reactionStart=performance.now();area.onclick=()=>{let ms=Math.round(performance.now()-reactionStart);area.onclick=null;closeModal();modal('反应力结果',`<h2 style="text-align:center">${ms} ms</h2><p style="text-align:center">${ms<300?'反应超快！':ms<500?'不错哦！':'再练练，下次更快！'}</p>`);if(ms<500)earn(5,'反应力挑战','reaction')}},delay)}
+function playEmoji(){let q=[['🍎📱','苹果手机'],['🌧️🐱🐶','倾盆大雨'],['🧊🍵','冰茶']][Math.floor(Math.random()*3)];modal('😀 Emoji 猜猜看',`<h1 style="text-align:center;font-size:48px">${q[0]}</h1><input id="emojiAnswer" placeholder="你猜是什么？">`,'<button class="btn" onclick="closeModal()">退出</button><button class="btn primary" onclick="emojiCheck('+JSON.stringify(q[1])+')">提交</button>')}
+function emojiCheck(a){let v=document.getElementById('emojiAnswer').value.trim();if(v===a){closeModal();earn(5,'Emoji 猜猜看答对','emoji')}else toast('答案不对，再试试看！')}
+function personality(){let types=['临时抱佛脚型 📚','稳扎稳打型 🐢','气氛担当型 🎉','考试直觉型 🔮'];let t=types[Math.floor(Math.random()*types.length)];modal('你的独中生人格',`<div style="text-align:center;padding:18px"><div style="font-size:48px">🎓</div><h2>${t}</h2><p>这只是娱乐测试，不是正式性格评估。分享给朋友看看你们是不是同一型！</p></div>`,'<button class="btn" onclick="closeModal()">完成</button><button class="btn primary" onclick="shareText('+JSON.stringify('我的 L3 独中生人格是：'+t).replace(/"/g,'&quot;')+')">分享结果</button>')}
+function shareText(t){if(navigator.share)navigator.share({title:'L3 FUN ZONE',text:t,url:location.href});else{navigator.clipboard?.writeText(t+' '+location.href);toast('分享内容已复制')}closeModal()}
+function openPrediction(){modal('🔮 UEC 成绩放榜预测',`<p>选出你对这次成绩的期待，留下属于自己的放榜纪念。</p><label class="mini">你的预测 / 期待</label><input id="prediction" placeholder="例如：希望所有科目顺利！"><p class="mini">这是娱乐互动，不代表真实成绩预测或保证。</p>`,'<button class="btn" onclick="closeModal()">稍后</button><button class="btn primary" onclick="submitPrediction()">提交</button>')}
+function submitPrediction(){let v=document.getElementById('prediction').value.trim();if(!v){toast('写下你的预测或祝福吧');return}closeModal();if(isMember())earn(10,'UEC 放榜预测活动','prediction');modal('提交成功！',`<p>你的放榜祝福：</p><h3>${escapeHtml(v)}</h3><p>愿每一份努力，都有好消息。</p>`)}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function inviteFriend(){if(!isMember()){auth();return}let link=location.href.split('#')[0]+'?ref='+encodeURIComponent(state.user.name);if(navigator.clipboard?.writeText){navigator.clipboard.writeText(link).then(()=>toast('邀请链接已复制！正式版会追踪有效注册。')).catch(()=>toast(link))}else toast(link)}
+const rewards=[['🖼️','限定电子壁纸','50 POINTS',50],['🏅','专属头像徽章','100 POINTS',100],['📚','L3 学习资料礼包','200 POINTS',200],['🎒','L3 周边惊喜包','500 POINTS',500]];
+function redeem(i){if(!isMember()){auth();return}let r=rewards[i];if(state.points<r[3]){toast('积分还不够哦，继续完成任务吧！');return}modal('确认兑换',`<p>确定使用 <b>${r[3]} FUN POINTS</b> 兑换「${r[1]}」吗？</p>`,'<button class="btn" onclick="closeModal()">再想想</button><button class="btn primary" onclick="confirmRedeem('+i+')">确认兑换</button>')}
+function confirmRedeem(i){let r=rewards[i];state.points-=r[3];state.history.unshift({date:today(),reason:'兑换：'+r[1],amount:-r[3]});save();closeModal();toast('兑换申请已记录（演示）')}
+function render(){let p=state.points;document.getElementById('pointsTop').textContent='✨ '+p+' POINTS';document.getElementById('authBtn').textContent=state.user?'Hi, '+state.user.name:'登录 / 注册';document.getElementById('homePoints').textContent=p;document.getElementById('shopPoints').textContent=p+' POINTS';document.getElementById('levelProgress').style.width=Math.min(100,p%100)+'%';document.getElementById('levelText').textContent=state.user?`Lv.${Math.floor(p/100)+1} FUN Explorer`:'注册成为会员，开始收集积分';document.getElementById('inviteCount').textContent=state.invites+' 位好友';
+ const cards=[['🌈','彩虹好运卡','愿今天的努力都有回响。'],['🍀','幸运四叶草','好事正在悄悄靠近你。'],['⭐','闪耀之星','今天也要相信自己的光。'],['🧋','奶茶快乐卡','先补充快乐，再继续出发。'],['🚀','逆袭启动卡','慢慢来，也能走很远。'],['🌻','向阳而生卡','保持热爱，继续发光。'],['🌙','月亮守护卡','今晚也要好好休息。'],['🦋','蜕变进行卡','每一步都算数。']];document.getElementById('cardGrid').innerHTML=cards.map((c,i)=>`<div class="lucky"><div class="row"><span class="tag">LUCKY CARD #0${i+1}</span><small>FREE</small></div><div><div class="big">${c[0]}</div><h4>${c[1]}</h4><small>${c[2]}</small></div></div>`).join('');
+ document.getElementById('rewardGrid').innerHTML=rewards.map((r,i)=>`<div class="tile"><div class="emoji">${r[0]}</div><h4>${r[1]}</h4><p>${r[2]}</p><button onclick="redeem(${i})">兑换奖励 →</button></div>`).join('');
+ document.getElementById('profilePanel').innerHTML=state.user?`<div class="row"><div><h3>欢迎回来，${escapeHtml(state.user.name)}！</h3><p class="mini">${escapeHtml(state.user.email)}</p></div><button class="btn small" onclick="logout()">退出登录</button></div><div class="profile-stats" style="margin-top:16px"><div class="stat"><strong>${p}</strong><span>FUN POINTS</span></div><div class="stat"><strong>${state.cards.length}</strong><span>收藏卡片</span></div><div class="stat"><strong>${state.invites}</strong><span>邀请好友</span></div></div>`:`<h3>还没有加入会员吗？</h3><p class="muted">注册后保存积分、收藏好运卡、兑换 L3 专属福利。</p><button class="btn primary" onclick="auth()">立即注册 / 登录</button>`;
+ document.getElementById('collectionGrid').innerHTML=state.cards.length?state.cards.map(c=>`<div class="lucky"><div class="big">${c[0]}</div><h4>${c[1]}</h4><small>${c[2]}</small></div>`).join(''):'<div class="panel muted" style="grid-column:1/-1">还没有收藏卡片。去好运专区抽取你的第一张卡吧！</div>';
+ document.getElementById('history').innerHTML=state.history.length?state.history.slice(0,12).map(h=>`<div class="row"><div><b>${escapeHtml(h.reason)}</b><div class="mini">${h.date}</div></div><strong style="color:${h.amount>0?'#20966a':'#d56b5b'}">${h.amount>0?'+':''}${h.amount}</strong></div>`).join(''):'<div class="muted">暂时没有积分记录。</div>';
+}
+document.getElementById('authBtn').addEventListener('click',()=>state.user?go('profile'):auth());
+document.getElementById('pointsTop').addEventListener('click',()=>go('profile'));
+render();
+</script>
+</body>
+</html>
